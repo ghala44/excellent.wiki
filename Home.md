@@ -36,4 +36,4 @@
 
 
 
-For more information [contact me](mailto: s444007260@st.uqu.edu.sa.com)
+For more information [contact me](mailto:s444007260@st.uqu.edu.sa)

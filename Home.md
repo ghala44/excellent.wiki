@@ -20,5 +20,6 @@
 |16-19     |79%        |
 |20-25     |40%        |
 |26-30     |21%        |
-
+ 
+![](https://github.com/uqu-cis-cs/playground-ghala44/blob/main/wiki%20images/first%20computer.jpg)
 

@@ -26,6 +26,7 @@
 
 ![](https://github.com/uqu-cis-cs/playground-ghala44/blob/main/wiki%20images/first%20computer.jpg)
 
+[For more pictures]https://github.com/uqu-cis-cs/playground-ghala44/blob/main/wiki%20images/first2.jpg
 
 ## An important file about the computer
 

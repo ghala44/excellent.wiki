@@ -26,3 +26,9 @@
 
 ![](https://github.com/uqu-cis-cs/playground-ghala44/blob/main/wiki%20images/first%20computer.jpg)
 
+
+## An important file on the computer
+
+[lec2 and 3 _ Linked Lists.pdf](https://github.com/ghala44/excellent/files/12504059/lec2.and.3._.Linked.Lists.pdf)
+
+

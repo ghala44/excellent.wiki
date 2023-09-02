@@ -43,6 +43,7 @@ Learning codes and fixing their errors gives you analytical skills
 ### Enhancing Creativity and Innovation
 The field of computer science has a broad scope, a competitive field, and a collaborative environment, thus enhancing creativity and innovation
 
+### A nice video to learn how the field of computers was established
 [Map of CS](https://www.youtube.com/watch?v=SzJ46YA_RaA)
 
 For more information [contact me](mailto:s444007260@st.uqu.edu.sa)

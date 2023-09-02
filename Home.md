@@ -1,10 +1,10 @@
 # Computer science is the best major because...
 
 
-## Contributing to building a brilliant future
+### Contributing to building a brilliant future
 
-## Challenges that sharpen your skills
+### Challenges that sharpen your skills
 
-## Rewarding salary
+### Rewarding salary
 
-## Solve many problems
+### Solve many problems

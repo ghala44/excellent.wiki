@@ -32,13 +32,16 @@
 
 [lec2 and 3 _ Linked Lists.pdf](https://github.com/ghala44/excellent/files/12504059/lec2.and.3._.Linked.Lists.pdf)
 
+ ## Benefits of computer science for individuals
+
+[Improving Analytical Skills](#improving-analytical-skills)
+[Enhancing Creativity and Innovation](#enhancing-creativity-and-innovation)
+
+### Improving Analytical Skills
+Learning codes and fixing their errors gives you analytical skills
+
+
+### Enhancing Creativity and Innovation
+The field of computer science has a broad scope, a competitive field, and a collaborative environment, thus enhancing creativity and innovation
+
 For more information [contact me](mailto:s444007260@st.uqu.edu.sa)
-
- `#` لعنوان الفصل الرئيسي
-   - `##` لعنوان الفصل الفرعي
-   - `###` لعنوان فصل فرعي آخر
-
-   - [عنوان الفصل الأول](#عنوان-الفصل-الأول)
-   - [عنوان الفصل الثاني](#عنوان-الفصل-الثاني)
-     - [عنوان الفصل الفرعي 1](#عنوان-الفصل-الفرعي-1)
-     - [عنوان الفصل الفرعي 2](#عنوان-الفصل-الفرعي-2)

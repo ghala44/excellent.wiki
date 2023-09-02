@@ -21,5 +21,7 @@
 |20-25     |40%        |
 |26-30     |21%        |
  
+
+## the first computer in the history
 ![](https://github.com/uqu-cis-cs/playground-ghala44/blob/main/wiki%20images/first%20computer.jpg)
 
